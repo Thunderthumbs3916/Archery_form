@@ -1,261 +1,282 @@
 {
   "Shot1": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 39.655327909911676\nMean displacment of nose: 107.6894316580147\nMean displacement of angle made by draw wrist, shoulder and elbow: 13.673746304705073",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 0.0\nMean displacement of the Mean displacment of nose: 0.0\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
-    "score": 71.4964601809808,
-    "quality": 42.9929203619616,
-    "consistency": 100.0
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 19.23612581889094\nMean displacment of nose: 91.87991300367203\nMean displacement of angle made by draw wrist, shoulder and elbow: 6.799506837050996",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: None\nSpreads away from median of the Mean displacment of nose: None\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: None",
+    "score": 64.8553537091638,
+    "quality": 64.8553537091638,
+    "consistency": null
   },
   "Shot2": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 47.20691636679997\nMean displacment of nose: 244.79176653384746\nMean displacement of angle made by draw wrist, shoulder and elbow: 13.762312268104441",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 3.775794228444148\nMean displacement of the Mean displacment of nose: 68.55116743791639\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.637904936199369",
-    "score": 38.97147913961162,
-    "quality": 42.904354398562226,
-    "consistency": 35.038603880661015
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 32.37046892204325\nMean displacment of nose: 110.49904051412743\nMean displacement of angle made by draw wrist, shoulder and elbow: 7.312446163158559",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 6.827956536993358\nSpreads away from median of the Mean displacment of nose: 2.0264633369549747\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.7543772488212243",
+    "score": 39.57771788089675,
+    "quality": 50.286480765350596,
+    "consistency": 28.8689549964429
   },
   "Shot3": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 49.562834328639944\nMean displacment of nose: 214.68549054150262\nMean displacement of angle made by draw wrist, shoulder and elbow: 17.076413848061414",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 3.879798861248123\nMean displacement of the Mean displacment of nose: 54.244087502071274\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.175657052490043",
-    "score": 40.045873639341664,
-    "quality": 39.59025281860525,
-    "consistency": 40.50149446007808
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 25.435887488601082\nMean displacment of nose: 101.1849062638083\nMean displacement of angle made by draw wrist, shoulder and elbow: 7.766959848408516",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.6215617525362166",
+    "score": 72.5709978997159,
+    "quality": 60.023847095114725,
+    "consistency": 85.1181487043171
   },
   "Shot4": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 36.67396968570474\nMean displacment of nose: 72.65306243554564\nMean displacement of angle made by draw wrist, shoulder and elbow: 12.514544198056113",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.110113274955873\nMean displacement of the Mean displacment of nose: 69.78369074544743\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.6563601989783585",
-    "score": 37.443179380256026,
-    "quality": 44.15212246861055,
-    "consistency": 30.734236291901507
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 29.92329672186652\nMean displacment of nose: 64.42957231209549\nMean displacement of angle made by draw wrist, shoulder and elbow: 2.8074475713192713",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.48819877651345245\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 73.23668483859944,
+    "quality": 58.8850182344266,
+    "consistency": 87.58835144277228
   },
   "Shot5": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 47.11185368291056\nMean displacment of nose: 100.82753229925082\nMean displacement of angle made by draw wrist, shoulder and elbow: 12.553089663118602",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 4.702025277588134\nMean displacement of the Mean displacment of nose: 65.28733747523422\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.4279331734615397",
-    "score": 42.463738612374534,
-    "quality": 44.113577003548066,
-    "consistency": 40.813900221201
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 43.30649657171467\nMean displacment of nose: 140.47530497482748\nMean displacement of angle made by draw wrist, shoulder and elbow: 4.325046182061354",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 3.6886838736968395\nSpreads away from median of the Mean displacment of nose: 1.7604016525093225\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 47.061495530743684,
+    "quality": 51.53123075747444,
+    "consistency": 42.59176030401292
   },
   "Shot6": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 33.53769011014772\nMean displacment of nose: 202.66060111250272\nMean displacement of angle made by draw wrist, shoulder and elbow: 5.458955869894162",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.669102778764389\nMean displacement of the Mean displacment of nose: 63.494638632506955\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.617793527889719",
-    "score": 42.44516636188393,
-    "quality": 51.0587683875441,
-    "consistency": 33.83156433622376
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 28.452414478946334\nMean displacment of nose: 82.56341513944231\nMean displacement of angle made by draw wrist, shoulder and elbow: 4.7160958067315875",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 79.57018915492625,
+    "quality": 59.140378309852544,
+    "consistency": 99.99999999999997
   },
   "Shot7": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 28.799220331232107\nMean displacment of nose: 80.82008225835911\nMean displacement of angle made by draw wrist, shoulder and elbow: 7.0624359598892985",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 6.5113385062209455\nMean displacement of the Mean displacment of nose: 63.77882068562858\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.5288078904215165",
-    "score": 44.017564456429575,
-    "quality": 57.915018113451765,
-    "consistency": 30.120110799407385
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 53.970256622936375\nMean displacment of nose: 243.8820030489327\nMean displacement of angle made by draw wrist, shoulder and elbow: 10.223359549857562",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 6.627834463632954\nSpreads away from median of the Mean displacment of nose: 5.506380742013086\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 1.9461933507807994",
+    "score": 32.71245042456769,
+    "quality": 46.4433071168091,
+    "consistency": 18.981593732326285
   },
   "Shot8": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 35.948107014137\nMean displacment of nose: 280.94710012800294\nMean displacement of angle made by draw wrist, shoulder and elbow: 3.76230821912933",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 6.111408648073519\nMean displacement of the Mean displacment of nose: 72.63685620808566\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.552356631826035",
-    "score": 43.26319094385425,
-    "quality": 51.765704908696115,
-    "consistency": 34.76067697901238
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 53.590714978458514\nMean displacment of nose: 270.9621816154562\nMean displacement of angle made by draw wrist, shoulder and elbow: 16.673404143608842",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 3.557387812192592\nSpreads away from median of the Mean displacment of nose: 6.1495184584848275\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.1966099806398196",
+    "score": 29.70186967541972,
+    "quality": 39.99326252305783,
+    "consistency": 19.410476827781608
   },
   "Shot9": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 25.305217899617958\nMean displacment of nose: 73.42036570125798\nMean displacement of angle made by draw wrist, shoulder and elbow: 2.1194021151077025",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 6.830317068591423\nMean displacement of the Mean displacment of nose: 73.42673812764359\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.6313426670014275",
-    "score": 45.81352989934258,
-    "quality": 62.47033157135896,
-    "consistency": 29.156728227326198
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 138.73158624529708\nMean displacment of nose: 319.27318232274257\nMean displacement of angle made by draw wrist, shoulder and elbow: 29.30210709387872",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 6.55993136633083\nSpreads away from median of the Mean displacment of nose: 4.697590977427566\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 5.095247137742442",
+    "score": 26.141873659466704,
+    "quality": 36.666666666666664,
+    "consistency": 15.617080652266745
   },
   "Shot10": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 37.227312829426566\nMean displacment of nose: 269.1246999036562\nMean displacement of angle made by draw wrist, shoulder and elbow: 5.44445182174556",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 6.225110444970171\nMean displacement of the Mean displacment of nose: 77.67991838670837\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.718222923597556",
-    "score": 48.124972437517215,
-    "quality": 51.06481174093935,
-    "consistency": 45.18513313409509
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 35.60007018754693\nMean displacment of nose: 228.00917251570039\nMean displacement of angle made by draw wrist, shoulder and elbow: 11.004175042154104",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.19918898160810725\nSpreads away from median of the Mean displacment of nose: 2.644075224377871\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.8554143269096386",
+    "score": 47.71970713528948,
+    "quality": 45.66249162451256,
+    "consistency": 49.776922646066396
   },
   "Shot11": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 39.18284975027785\nMean displacment of nose: 80.62116895964773\nMean displacement of angle made by draw wrist, shoulder and elbow: 2.8642672119168977",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.76629922115553\nMean displacement of the Mean displacment of nose: 77.5718964092015\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.647522193110924",
-    "score": 49.54064079689235,
-    "quality": 52.13988866170129,
-    "consistency": 46.941392932083396
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 53.48828696599185\nMean displacment of nose: 214.34799810753555\nMean displacement of angle made by draw wrist, shoulder and elbow: 18.608389369342472",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 1.1870543139515406\nSpreads away from median of the Mean displacment of nose: 0.6552168958203799\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 2.258868686120904",
+    "score": 40.9930436931171,
+    "quality": 38.058277297324196,
+    "consistency": 43.92781008891001
   },
   "Shot12": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 37.85139102601751\nMean displacment of nose: 66.84294828578007\nMean displacement of angle made by draw wrist, shoulder and elbow: 2.3753425730993127",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.310054580393918\nMean displacement of the Mean displacment of nose: 77.37631457704589\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.792381094777833",
-    "score": 50.80691727053866,
-    "quality": 52.343607261208625,
-    "consistency": 49.2702272798687
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 145.53842746253193\nMean displacment of nose: 452.6871155367256\nMean displacement of angle made by draw wrist, shoulder and elbow: 30.868808246495515",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 7.295461749394215\nSpreads away from median of the Mean displacment of nose: 2.1761428412932515\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 2.5285087151512307",
+    "score": 29.370545962633866,
+    "quality": 36.666666666666664,
+    "consistency": 22.074425258601067
   },
   "Shot13": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 30.700941163418502\nMean displacment of nose: 83.16490096395981\nMean displacement of angle made by draw wrist, shoulder and elbow: 3.597184283521049",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.382762807689883\nMean displacement of the Mean displacment of nose: 75.35479056742031\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.581437864134272",
-    "score": 45.41484273638484,
-    "quality": 56.16470267047122,
-    "consistency": 34.664982802298454
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 55.78868848758175\nMean displacment of nose: 163.05771790109148\nMean displacement of angle made by draw wrist, shoulder and elbow: 12.942775075008232",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.7698520317401328\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.31097375275207534",
+    "score": 59.63015147526596,
+    "quality": 43.723891591658436,
+    "consistency": 75.5364113588735
   },
   "Shot14": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 46.493287880960224\nMean displacment of nose: 142.44396656817815\nMean displacement of angle made by draw wrist, shoulder and elbow: 8.466902305204735",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.688178153038662\nMean displacement of the Mean displacment of nose: 70.07622069720038\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.712343989463599",
-    "score": 48.53934324142847,
-    "quality": 49.221829491325444,
-    "consistency": 47.85685699153149
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 61.03090933183913\nMean displacment of nose: 173.26381921531984\nMean displacement of angle made by draw wrist, shoulder and elbow: 13.873732908537749",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.2844011312584148\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.34140272513638426",
+    "score": 63.10421253415118,
+    "quality": 42.792933758128925,
+    "consistency": 83.41549131017344
   },
   "Shot15": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 21.00474224052091\nMean displacment of nose: 62.342816129289865\nMean displacement of angle made by draw wrist, shoulder and elbow: 5.208275650266344",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 6.349184967701143\nMean displacement of the Mean displacment of nose: 69.52523351948957\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.550129450968585",
-    "score": 45.62020520229132,
-    "quality": 64.25506925963599,
-    "consistency": 26.98534114494665
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 106.11487716692744\nMean displacment of nose: 413.35823313707857\nMean displacement of angle made by draw wrist, shoulder and elbow: 30.20025632954528",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 1.9843313189308522\nSpreads away from median of the Mean displacment of nose: 2.2931977969545874\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 2.0673768478299834",
+    "score": 34.39877520041016,
+    "quality": 36.666666666666664,
+    "consistency": 32.13088373415364
   },
   "Shot16": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 34.40733305576605\nMean displacment of nose: 74.55768536721234\nMean displacement of angle made by draw wrist, shoulder and elbow: 5.471492590875243",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 6.119659517149958\nMean displacement of the Mean displacment of nose: 68.19450221505463\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.417977348766038",
-    "score": 47.010911261541224,
-    "quality": 51.05354475380199,
-    "consistency": 42.96827776928047
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 65.8640818828611\nMean displacment of nose: 297.18875552720766\nMean displacement of angle made by draw wrist, shoulder and elbow: 26.96235476464765",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.46014318335423887\nSpreads away from median of the Mean displacment of nose: 0.756373201221109\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 1.6690294222576818",
+    "score": 44.667210256547975,
+    "quality": 36.666666666666664,
+    "consistency": 52.66775384642929
   },
   "Shot17": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 24.08722686337428\nMean displacment of nose: 50.314415004615874\nMean displacement of angle made by draw wrist, shoulder and elbow: 3.0965719064991415",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 6.5301843569637485\nMean displacement of the Mean displacment of nose: 67.69317244489267\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.282444041731561",
-    "score": 48.1746723153779,
-    "quality": 67.7759635866215,
-    "consistency": 28.573381044134294
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 42.28561857187819\nMean displacment of nose: 231.8673119463064\nMean displacement of angle made by draw wrist, shoulder and elbow: 11.753085200553095",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.14264253085903456\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 70.28306418330808,
+    "quality": 44.91358146611358,
+    "consistency": 95.65254690050259
   },
   "Shot18": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 35.63049811021702\nMean displacment of nose: 91.5579122772318\nMean displacement of angle made by draw wrist, shoulder and elbow: 4.569216180150676",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 6.196931481789862\nMean displacement of the Mean displacment of nose: 65.35166400871165\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.229031052835442",
-    "score": 52.63890539885962,
-    "quality": 51.429493258270554,
-    "consistency": 53.848317539448686
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 122.4026122015629\nMean displacment of nose: 295.7064563008678\nMean displacement of angle made by draw wrist, shoulder and elbow: 39.303770442909084",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 3.781601998909385\nSpreads away from median of the Mean displacment of nose: 0.6600385600353348\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.1382736032763754",
+    "score": 33.94561593336901,
+    "quality": 36.666666666666664,
+    "consistency": 31.22456520007136
   },
   "Shot19": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 35.66193849441734\nMean displacment of nose: 91.357295591467\nMean displacement of angle made by draw wrist, shoulder and elbow: 2.443940907415159",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.894244859062885\nMean displacement of the Mean displacment of nose: 63.12176964349127\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 4.108047465490911",
-    "score": 53.173560014043964,
-    "quality": 52.31502462191035,
-    "consistency": 54.03209540617758
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 166.403006626289\nMean displacment of nose: 395.3513898682171\nMean displacement of angle made by draw wrist, shoulder and elbow: 37.96584548173904",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 4.128148138644397\nSpreads away from median of the Mean displacment of nose: 1.6880903702520265\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 2.297057959794464",
+    "score": 32.34402797743854,
+    "quality": 36.666666666666664,
+    "consistency": 28.021389288210415
   },
   "Shot20": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 40.74572833917695\nMean displacment of nose: 87.79467641915872\nMean displacement of angle made by draw wrist, shoulder and elbow: 4.92725463948223",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.8314278258488565\nMean displacement of the Mean displacment of nose: 61.106824934614565\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.917398007050141",
-    "score": 46.336031915089926,
-    "quality": 51.280310566882406,
-    "consistency": 41.391753263297446
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 127.5661140039048\nMean displacment of nose: 283.251043797169\nMean displacement of angle made by draw wrist, shoulder and elbow: 24.495980609382844",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 2.0673309563218383\nSpreads away from median of the Mean displacment of nose: 0.5036776164971458\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.7823642539491382",
+    "score": 43.1075192415161,
+    "quality": 36.666666666666664,
+    "consistency": 49.54837181636553
   },
   "Shot21": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 45.581689582423536\nMean displacment of nose: 62.99247289710397\nMean displacement of angle made by draw wrist, shoulder and elbow: 2.427406567682069",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.982958090596173\nMean displacement of the Mean displacment of nose: 59.85516450942395\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.8814403623966585",
-    "score": 42.07165832955493,
-    "quality": 52.321913930132474,
-    "consistency": 31.821402728977386
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 123.00396850177714\nMean displacment of nose: 201.8509926133738\nMean displacement of angle made by draw wrist, shoulder and elbow: 27.97314470207517",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 1.7527700982012566\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.7718908101369961",
+    "score": 47.81606400035345,
+    "quality": 36.666666666666664,
+    "consistency": 58.965461334040235
   },
   "Shot22": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 40.069237243025604\nMean displacment of nose: 77.97421935608821\nMean displacement of angle made by draw wrist, shoulder and elbow: 7.599494959103551",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.860524725955308\nMean displacement of the Mean displacment of nose: 58.201950756112154\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.7202519031753796",
-    "score": 46.42133984147448,
-    "quality": 50.16687710037352,
-    "consistency": 42.675802582575436
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 136.14010846633863\nMean displacment of nose: 229.71968287738926\nMean displacement of angle made by draw wrist, shoulder and elbow: 33.20284883176275",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 1.55502766461935\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 1.0511569920626789",
+    "score": 47.11870456961756,
+    "quality": 36.666666666666664,
+    "consistency": 57.57074247256847
   },
   "Shot23": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 46.70656032488112\nMean displacment of nose: 110.62123277230558\nMean displacement of angle made by draw wrist, shoulder and elbow: 6.873190641665402",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 6.023387302240141\nMean displacement of the Mean displacment of nose: 55.86313161108883\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.6986445943482584",
-    "score": 47.032157388733935,
-    "quality": 50.46950389930608,
-    "consistency": 43.59481087816179
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 175.71379540885405\nMean displacment of nose: 339.85722332619014\nMean displacement of angle made by draw wrist, shoulder and elbow: 37.78676939315373",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 1.8407739817693405\nSpreads away from median of the Mean displacment of nose: 1.1409644988016445\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.8439375990163958",
+    "score": 40.67107248412833,
+    "quality": 36.666666666666664,
+    "consistency": 44.67547830158999
   },
   "Shot24": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 35.11420714515785\nMean displacment of nose: 49.686966024259796\nMean displacement of angle made by draw wrist, shoulder and elbow: 4.799029910272361",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.857976872502799\nMean displacement of the Mean displacment of nose: 54.97336854088586\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.5887761416383834",
-    "score": 48.67855039929303,
-    "quality": 56.490254525256624,
-    "consistency": 40.866846273329436
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 160.93628053799887\nMean displacment of nose: 288.40740899623114\nMean displacement of angle made by draw wrist, shoulder and elbow: 34.720358166332076",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.7347373398554664\nSpreads away from median of the Mean displacment of nose: 0.5838170577607126\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.5969121005459066",
+    "score": 48.8752827012798,
+    "quality": 36.666666666666664,
+    "consistency": 61.08389873589293
   },
   "Shot25": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 32.97351189654419\nMean displacment of nose: 59.95528098661255\nMean displacement of angle made by draw wrist, shoulder and elbow: 4.005001581585546",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.785598759407366\nMean displacement of the Mean displacment of nose: 53.84720665165806\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.4679294185018223",
-    "score": 44.57557434470415,
-    "quality": 51.68694218103308,
-    "consistency": 37.46420650837521
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 87.93185459041472\nMean displacment of nose: 222.1790578737884\nMean displacement of angle made by draw wrist, shoulder and elbow: 17.620932529617715",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 69.52286706852446,
+    "quality": 39.04573413704895,
+    "consistency": 99.99999999999997
   },
   "Shot26": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 42.08347210506261\nMean displacment of nose: 68.44631513155979\nMean displacement of angle made by draw wrist, shoulder and elbow: 5.535009541088071",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.759328631612542\nMean displacement of the Mean displacment of nose: 52.57759707882093\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.35859509829653",
-    "score": 44.36719972512883,
-    "quality": 51.02707935787996,
-    "consistency": 37.707320092377685
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 76.26191745959252\nMean displacment of nose: 112.78898096905297\nMean displacement of angle made by draw wrist, shoulder and elbow: 18.945617723026356",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 68.86052447182014,
+    "quality": 37.72104894364031,
+    "consistency": 99.99999999999997
   },
   "Shot27": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 35.532051723977524\nMean displacment of nose: 77.41099154089409\nMean displacement of angle made by draw wrist, shoulder and elbow: 7.788167386921757",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.6043948823818015\nMean displacement of the Mean displacment of nose: 51.20022874125856\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.40650444664652",
-    "score": 48.63272538328342,
-    "quality": 50.0882635887826,
-    "consistency": 47.17718717778424
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 119.30943010256622\nMean displacment of nose: 403.5582202604391\nMean displacement of angle made by draw wrist, shoulder and elbow: 27.843132364193128",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.533979568456926\nSpreads away from median of the Mean displacment of nose: 1.7769089322387526\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.22080786009813982",
+    "score": 47.19316727625622,
+    "quality": 36.666666666666664,
+    "consistency": 57.71966788584578
   },
   "Shot28": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 42.7284138627617\nMean displacment of nose: 102.96085049331838\nMean displacement of angle made by draw wrist, shoulder and elbow: 8.89074913953926",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.614392461008066\nMean displacement of the Mean displacment of nose: 49.50773540891713\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.3342404343644847",
-    "score": 47.986737393905415,
-    "quality": 48.5154181007679,
-    "consistency": 47.45805668704293
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 79.17285972745648\nMean displacment of nose: 315.8630938004505\nMean displacement of angle made by draw wrist, shoulder and elbow: 15.862583355638991",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.8673166970883777\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 61.00559211054609,
+    "quality": 40.804083311027675,
+    "consistency": 81.20710091006451
   },
   "Shot29": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 47.290019713285226\nMean displacment of nose: 86.08451920348249\nMean displacement of angle made by draw wrist, shoulder and elbow: 9.700889987330306",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.773099100715293\nMean displacement of the Mean displacment of nose: 48.20384186309425\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.2710256370878144",
-    "score": 41.73795056824209,
-    "quality": 47.16518335444949,
-    "consistency": 36.31071778203469
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 76.69192839955184\nMean displacment of nose: 347.4033235021442\nMean displacement of angle made by draw wrist, shoulder and elbow: 19.188901084547076",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.9107054213578298\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 59.032732204290745,
+    "quality": 37.47776558211959,
+    "consistency": 80.5876988264619
   },
   "Shot30": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 37.995156424265616\nMean displacment of nose: 97.62284385746013\nMean displacement of angle made by draw wrist, shoulder and elbow: 5.796021209784865",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.588692332558012\nMean displacement of the Mean displacment of nose: 46.78140100886423\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.1934135952664824",
-    "score": 55.45260556501205,
-    "quality": 50.918324495922974,
-    "consistency": 59.98688663410113
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 30.17244504381498\nMean displacment of nose: 180.0688344747494\nMean displacement of angle made by draw wrist, shoulder and elbow: 34.19301203916905",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 1.169385687306011",
+    "score": 60.00330264539414,
+    "quality": 42.75851652061673,
+    "consistency": 77.24808877017156
   },
   "Shot31": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 39.05645044496146\nMean displacment of nose: 86.15272679589005\nMean displacement of angle made by draw wrist, shoulder and elbow: 2.5975638919161965",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.448812357464864\nMean displacement of the Mean displacment of nose: 45.60631888444885\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.198955335818804",
-    "score": 51.475247813842124,
-    "quality": 52.25101504503491,
-    "consistency": 50.699480582649336
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 82.97000342262007\nMean displacment of nose: 160.89238116300976\nMean displacement of angle made by draw wrist, shoulder and elbow: 29.619920685969323",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.06381059245612357\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.40031173502072653",
+    "score": 62.11312172802866,
+    "quality": 36.666666666666664,
+    "consistency": 87.55957678939065
   },
   "Shot32": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 37.208591762344035\nMean displacment of nose: 65.36209618460789\nMean displacement of angle made by draw wrist, shoulder and elbow: 3.6973718586829656",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.29714464560493\nMean displacement of the Mean displacment of nose: 44.81201130453089\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.1902825259839287",
-    "score": 50.15808500866778,
-    "quality": 51.79276172554876,
-    "consistency": 48.52340829178681
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 49.145298986261864\nMean displacment of nose: 335.281867766783\nMean displacement of angle made by draw wrist, shoulder and elbow: 22.70427809803092",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.9827718255796258\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 58.132968525035295,
+    "quality": 36.666666666666664,
+    "consistency": 79.59927038340392
   },
   "Shot33": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 44.64032739054812\nMean displacment of nose: 64.08229505973024\nMean displacement of angle made by draw wrist, shoulder and elbow: 2.9120617220511003",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.346646298100689\nMean displacement of the Mean displacment of nose: 44.084583501671226\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.2699858133864583",
-    "score": 42.66562947873141,
-    "quality": 52.1199742824787,
-    "consistency": 33.21128467498412
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 35.06916655243028\nMean displacment of nose: 417.83823784762814\nMean displacement of angle made by draw wrist, shoulder and elbow: 6.725611340647419",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 1.4334371054443846\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 62.43869883958598,
+    "quality": 50.53099527473024,
+    "consistency": 74.34640240444173
   },
   "Shot34": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 41.48424529355097\nMean displacment of nose: 71.95762092031528\nMean displacement of angle made by draw wrist, shoulder and elbow: 1.633842606775476",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.297993307135992\nMean displacement of the Mean displacment of nose: 43.25494643341779\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.3603496371764567",
-    "score": 46.58821899033887,
-    "quality": 52.65256558051021,
-    "consistency": 40.52387240016753
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 93.6561266534203\nMean displacment of nose: 380.5345409560048\nMean displacement of angle made by draw wrist, shoulder and elbow: 26.41802577604088",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.27845406516126964\nSpreads away from median of the Mean displacment of nose: 0.952306523267003\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.33416432311855",
+    "score": 51.81619115556984,
+    "quality": 36.666666666666664,
+    "consistency": 66.96571564447302
   },
   "Shot35": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 33.167854694556354\nMean displacment of nose: 85.25848152802645\nMean displacement of angle made by draw wrist, shoulder and elbow: 4.114394719907574",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.277645663330867\nMean displacement of the Mean displacment of nose: 42.27307016409678\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.297192021581303",
-    "score": 46.68464232471752,
-    "quality": 51.619002200038516,
-    "consistency": 41.75028244939653
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 100.63821143014523\nMean displacment of nose: 280.8937850624187\nMean displacement of angle made by draw wrist, shoulder and elbow: 29.32304410130472",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.39249835224365354\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.4162068258396995",
+    "score": 58.204861374285215,
+    "quality": 36.666666666666664,
+    "consistency": 79.74305608190377
   },
   "Shot36": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 36.65646253060004\nMean displacment of nose: 82.73845521153306\nMean displacement of angle made by draw wrist, shoulder and elbow: 3.4771492103014245",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 5.1651118463169725\nMean displacement of the Mean displacment of nose: 41.36313599233799\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.332903312903665",
-    "score": 51.04187855945291,
-    "quality": 51.884521162374405,
-    "consistency": 50.19923595653142
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 72.6800151885212\nMean displacment of nose: 304.6778515345762\nMean displacement of angle made by draw wrist, shoulder and elbow: 22.447645014584566",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.20974666183931961\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 65.25843190033528,
+    "quality": 36.666666666666664,
+    "consistency": 93.8501971340039
   },
   "Shot37": {
-    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 119.23168223272377\nMean displacment of nose: 125.7808950472039\nMean displacement of angle made by draw wrist, shoulder and elbow: 25.829645735018513",
-    "combined": "\n ----- All shots combined -----\nMean displacement of the Mean displacement of draw/right wrist: 7.53249667194205\nMean displacement of the Mean displacment of nose: 41.154442932758315\nmean displacement of the Mean displacement of angle made by draw wrist, shoulder and elbow: 3.4734933158296575",
-    "score": 31.568518984374478,
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 72.03355781931242\nMean displacment of nose: 249.51494554996722\nMean displacement of angle made by draw wrist, shoulder and elbow: 20.923918156209833",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 68.33333333333331,
     "quality": 36.666666666666664,
-    "consistency": 26.470371302082288
+    "consistency": 99.99999999999997
+  },
+  "Shot38": {
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 151.9570062101797\nMean displacment of nose: 248.66573513735105\nMean displacement of angle made by draw wrist, shoulder and elbow: 36.84279411912789",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 1.842896956026982\nSpreads away from median of the Mean displacment of nose: 0.0\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 1.4407970313839193",
+    "score": 44.54768227292095,
+    "quality": 36.666666666666664,
+    "consistency": 52.428697879175246
+  },
+  "Shot39": {
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 49.53363800601407\nMean displacment of nose: 348.73440987060746\nMean displacement of angle made by draw wrist, shoulder and elbow: 20.95520646135909",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 0.0\nSpreads away from median of the Mean displacment of nose: 0.7793253369506014\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 0.0",
+    "score": 59.5954544968443,
+    "quality": 36.666666666666664,
+    "consistency": 82.52424232702192
+  },
+  "Shot40": {
+    "small_str": "\n ----- New Shot -----\nMean displacement of draw/right wrist: 147.39980927631092\nMean displacment of nose: 293.31137665492383\nMean displacement of angle made by draw wrist, shoulder and elbow: 35.81182192675979",
+    "z_scores": "\n ----- All Shots -----\nSpreads away from median of the Mean displacement of draw/right wrist: 1.7560682790583158\nSpreads away from median of the Mean displacment of nose: 0.11110825114361654\nSpreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: 1.3357349674454668",
+    "score": 44.28389139765895,
+    "quality": 36.666666666666664,
+    "consistency": 51.90111612865123
   }
 }

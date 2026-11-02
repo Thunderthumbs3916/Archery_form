@@ -34,10 +34,9 @@ data_dict = {
 analyse = src.analysis.analyse()
 
 WRIST_NOSE_DIST_THRESHOLD = 0.24
-BUFFER_SIZE = 15
-MOVEMENT_THRESHOLD = 0.01
-LOST_ANCHOR_THRESHOLD = 10
-ELBOW_HEIGHT_TOLLERANCE = 0.02
+MOVEMENT_THRESHOLD = 0.02
+LOST_ANCHOR_THRESHOLD = 5
+ELBOW_HEIGHT_TOLLERANCE = 0.05
 
 
 def distance(part1: str or list, part2: str or list, landmarks: list, w=0, h=0) -> bool:
@@ -90,7 +89,7 @@ def true_anchor(raw_anchor):
 
     if anchor_frames >= LOST_ANCHOR_THRESHOLD:
         anchor = True
-    if lost_anchor_frames >= LOST_ANCHOR_THRESHOLD:
+    if lost_anchor_frames >= 13:
         anchor = False
     return anchor
 

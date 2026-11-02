@@ -89,9 +89,19 @@ class analyse():
                     f"Mean displacement of angle made by draw wrist, shoulder and elbow: {angle_disp}")
         elif mode == 2:
             return (f"\n ----- {title} -----\n"
-                    f"Median of the Mean displacement of draw/right wrist: {wrist_disp}\n"
-                    f"Median of the Mean displacment of nose: {nose_disp}\n"
-                    f"Median of the Mean displacement of angle made by draw wrist, shoulder and elbow: {angle_disp}")
+                    f"Spreads away from median of the Mean displacement of draw/right wrist: {wrist_disp}\n"
+                    f"Spreads away from median of the Mean displacment of nose: {nose_disp}\n"
+                    f"Spreads away from median of the Mean displacement of angle made by draw wrist, shoulder and elbow: {angle_disp}")
+
+    def z_score(self, wrist_disp, nose_disp, angle_disp, stats):
+        z={}
+        for value, key in ((wrist_disp, "wrist"), (nose_disp, "nose"), (angle_disp, "angle")):
+            typical, spread = stats[key]
+            if value == -1 or typical is None or not spread:
+                z[key] = None
+            else:
+                z[key] = max(0, value-typical) / spread
+        return z
 
     def anchor_analysis(self, data, all_shots, shot_num):
         wrist_disp = self.mean_displacement(data, "draw_wrist")
@@ -108,7 +118,9 @@ class analyse():
                                           nose_disp,
                                           angle_disp, 1)
 
-        combined_str, stats = self.cross_shot_analysis(all_shots)
+        stats = self.cross_shot_analysis(all_shots)
+        z = self.z_score(wrist_disp, nose_disp, angle_disp, stats)
+        combined_str = self.format_analysis("All Shots", z["wrist"], z["nose"], z["angle"], 2)
         score, quality, consistency = self.shot_score(wrist_disp, nose_disp, angle_disp, stats)
         score_str = f"\n Consistency score: {score}"
 
@@ -131,7 +143,7 @@ class analyse():
         except FileNotFoundError:
             curr_samples = {}
 
-        curr_samples[shot_key] = {"small_str": shot_str, "combined": combined_str, "score": score, "quality": quality,
+        curr_samples[shot_key] = {"small_str": shot_str, "z_scores": combined_str, "score": score, "quality": quality,
                                   "consistency": consistency}
 
         with open('data/samples.json', "w") as f:
@@ -168,12 +180,10 @@ class analyse():
             nose_typical *= 10000
             nose_spread *= 10000
 
-        mystr = self.format_analysis("All shots combined", wrist_spread, nose_spread, angle_spread, 2)
-
         stats = {"wrist": (wrist_typical, wrist_spread),
                  "nose": (nose_typical, nose_spread),
                  "angle": (angle_typical, angle_spread)}
-        return mystr, stats
+        return stats
 
     def mean_and_spread(self, values): # not used anymore
         if len(values) == 0:
@@ -197,18 +207,11 @@ class analyse():
 
     def consistency_score(self, wrist_disp, nose_disp, angle_disp, stats):
         scores = []
+        z=self.z_score(wrist_disp, nose_disp, angle_disp, stats)
+        for v in z.values():
+            if v is not None:
+                scores.append(100/(1+v))
 
-        for value, key in ((wrist_disp, "wrist"), (nose_disp, "nose"), (angle_disp, "angle")):
-            if value == -1:
-                continue
-            typical, spread = stats[key]
-            if typical is None:
-                continue
-            if spread == 0:
-                scores.append(100)
-            else:
-                deviation = max(0, value - typical) / spread
-                scores.append(100 / (1 + deviation))
 
         if len(scores) == 0:
             return None
