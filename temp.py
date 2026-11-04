@@ -49,12 +49,12 @@
 
 import json, re, csv
 
-PATH = "data/samples2.json"  # path to your BACKUP copy
+PATH = "data/samples.json"  # path to your BACKUP copy
 num = r"-?\d+(?:\.\d+)?(?:e[-+]?\d+)?"
 shots = json.load(open(PATH))
 rows = []
 for key, s in shots.items():
-    wrist, nose, elbow = [float(x) for x in re.findall(num, s["small_str"])]
+    wrist, nose, elbow = [float(x) for x in re.findall(num, s["z_scores"])]
     rows.append([int(key.replace("Shot", "")), wrist, nose, elbow,
                  s["quality"], s["consistency"], s["score"]])
 rows.sort(key=lambda r: r[0])
@@ -62,4 +62,4 @@ with open("scores_v0.csv", "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["shot_no", "wrist", "nose", "elbow", "threshold", "consistency", "final"])
     w.writerows(rows)
-print(len(rows), "shots written")  # expect 37
+print(len(rows), "shots written")
