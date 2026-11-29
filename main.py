@@ -33,7 +33,6 @@ data_dict = {
     }
 analyse = src.analysis.analyse()
 
-WRIST_NOSE_DIST_THRESHOLD = 0.24
 MOVEMENT_THRESHOLD = 0.02
 LOST_ANCHOR_THRESHOLD = 10
 ELBOW_HEIGHT_TOLLERANCE = 0.05
